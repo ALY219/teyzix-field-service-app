@@ -1,0 +1,6 @@
+{
+  "name": "FinPulse",
+  "description": "Field Service Management & Smart Ledger for field technicians to manage service requests, update statuses, and submit completion reports with photo evidence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
